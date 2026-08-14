@@ -9,6 +9,8 @@ from .loader import load_profile
 from .models import ProfileValidationError
 
 
+import utils.transport
+import utils.session
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description="Generate Markdown, DOCX, and PDF portfolio documents from JSON data.",
